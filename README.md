@@ -1,6 +1,3 @@
-# MLB-Game-Predictor
-A machine learning pipeline for predicting daily MLB games based on constantly updated data
-
 # MLB Game Prediction Pipeline — Gameplan
 
 An end-to-end automated system that runs on a Proxmox homelab, predicts MLB game outcomes daily, places bets on Kalshi automatically, and sends email updates with predictions and accuracy recaps.
